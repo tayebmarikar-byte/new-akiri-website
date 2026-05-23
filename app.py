@@ -42,7 +42,7 @@ from oauth2client.service_account import ServiceAccountCredentials
 
 
 # =============================================================
-#                           CONFIG
+#                            CONFIG
 # =============================================================
 
 # ---- 1. Path to your service-account credentials file ------
@@ -99,13 +99,20 @@ def _extract_sheet_id(value: str) -> str:
 def get_worksheet():
     """Authorize with gspread and return the target worksheet,
     creating the tab (with headers) if it doesn't yet exist."""
-    if not os.path.exists(CREDENTIALS_PATH):
-        raise FileNotFoundError(
-            f"Couldn't find {CREDENTIALS_PATH}. "
-            "Place your service account JSON next to app.py and name it credentials.json."
-        )
+    
+    # --- RENDER CLOUD SECURITY PATCH ADDED HERE ---
+    if 'GOOGLE_CREDENTIALS' in os.environ:
+        creds_dict = json.loads(os.environ['GOOGLE_CREDENTIALS'])
+        creds = ServiceAccountCredentials.from_json_keyfile_dict(creds_dict, SCOPES)
+    else:
+        if not os.path.exists(CREDENTIALS_PATH):
+            raise FileNotFoundError(
+                f"Couldn't find {CREDENTIALS_PATH}. "
+                "Place your service account JSON next to app.py and name it credentials.json."
+            )
+        creds = ServiceAccountCredentials.from_json_keyfile_name(CREDENTIALS_PATH, SCOPES)
+    # ----------------------------------------------
 
-    creds = ServiceAccountCredentials.from_json_keyfile_name(CREDENTIALS_PATH, SCOPES)
     client = gspread.authorize(creds)
 
     sheet_id = _extract_sheet_id(SPREADSHEET_ID)
@@ -131,7 +138,7 @@ def get_worksheet():
 
 
 # =============================================================
-#                          FLASK APP
+#                            FLASK APP
 # =============================================================
 
 app = Flask(__name__, static_folder=None)
@@ -201,7 +208,7 @@ def submit():
 
 
 # =============================================================
-#                            MAIN
+#                              MAIN
 # =============================================================
 
 if __name__ == "__main__":
