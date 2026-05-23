@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Mobula Pendant — Roseate · Akiri Art Studio</title>
+  <meta name="description" content="A fever of reef manta rays, in a warm dusk colorway. The Mobula Pendant — Roseate — by Akiri Art Studio. Cable or snake chain." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/jpeg" href="assets/akiribadge.jpg" />
+</head>
+<body class="subpage theme--roseate">
+
+  <header class="nav scrolled" id="topNav">
+    <a href="index.html" class="nav__brand" aria-label="Akiri Art Studio — Home">
+      <img src="assets/akiribadge.jpg" alt="Akiri Art Studio" class="nav__badge" />
+      <span class="nav__wordmark">Akiri<em>art studio</em></span>
+    </a>
+    <nav>
+      <ul class="nav__links">
+        <li><a href="index.html#story">Story</a></li>
+        <li><a href="index.html#collection">Collection</a></li>
+        <li><a href="index.html#ethos">Ethos</a></li>
+        <li><a href="index.html#inquiry-form">Inquire</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="product-hero">
+    <div class="product-hero__visual">
+      <img src="assets/Akiri Studio-NOOF1145 19.jpg" alt="The Mobula Pendant in Roseate — inspired by reef manta rays" />
+    </div>
+
+    <div class="product-hero__content">
+      <span class="eyebrow product-hero__eyebrow">No. 02 · Roseate Colourway</span>
+      <h1 class="product-hero__title">The <em>Mobula</em><br>Pendant.</h1>
+      <p class="product-hero__lede">
+        A fever of rays, slowed down to one. A warm, dusk-coloured pledge of friendship, love, and radiance.
+      </p>
+
+      <!-- STANDARDIZED 3-ITEM META -->
+      <div class="product-hero__meta">
+        <div class="product-hero__meta-item">
+          <span class="eyebrow">Chain</span>
+          <span>Cable or snake</span>
+        </div>
+        <div class="product-hero__meta-item">
+          <span class="eyebrow">Colourway</span>
+          <span>Roseate</span>
+        </div>
+        <div class="product-hero__meta-item">
+          <span class="eyebrow">Made</span>
+          <span>To order, in Malé</span>
+        </div>
+      </div>
+
+      <a href="index.html#inquiry-form" class="btn">
+        <span>Reach out to place order</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="product-essay">
+    <div class="product-essay__inner">
+      <span class="eyebrow">The story</span>
+      <h2>Manta rays don't travel alone. <em>Neither, really, do we.</em></h2>
+
+      <p class="lede">
+        When reef manta rays meet in the lagoons of the Maldives, they gather in slow, looping ceremonies the divers call a "fever" — circles of devotion drawn across the water.
+      </p>
+
+      <p>
+        Each fever is a quiet kind of choreography. One ray leads; the others fold in behind, wing tipping into wing, drawing rings around the same patch of bright water for an hour, sometimes a whole afternoon. They are not hunting. They are not migrating. They are simply choosing, again and again, to stay in the same circle. It is the closest thing the ocean has to friendship.
+      </p>
+
+      <p>
+        The Mobula Pendant is our shorthand for that. A single ray, held mid-glide, set in the roseate colourway — the soft coppery pink of an island sky at six p.m., when the day has spent itself and is just beginning to turn warm. It's a piece for the people you keep circling back to. For the ones who circle back to you. For an afternoon you both remember a little differently and love anyway.
+      </p>
+
+      <p>
+        Set on a cable chain, it reads quiet and everyday. On a snake chain, it sits closer to the skin — denser, more deliberate. Both wear like an open invitation.
+      </p>
+    </div>
+  </section>
+
+  <section class="product-gallery">
+    <div class="product-gallery__inner">
+      <div class="reveal">
+        <img src="assets/Akiri Studio-NOOF0861 07.jpg" alt="The Mobula Roseate Pendant — worn, lifestyle image" loading="lazy" />
+      </div>
+      <div class="reveal">
+        <img src="assets/Akiri Studio-NOOF0914 09.jpg" alt="A close-up of the Mobula Roseate Pendant" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-strip">
+    <div class="cta-strip__inner reveal">
+      <h2>For the people you <em>keep circling back to.</em></h2>
+      <p>Tell us who it's for and which chain you'd like — we'll reply with pricing and timing.</p>
+      <a href="index.html#inquiry-form" class="btn btn--ghost">
+        <span>Reach out to place order</span>
+      </a>
+    </div>
+  </section>
+
+  <footer class="page-footer">
+    <span>© <span id="year"></span> Akiri Art Studio · <a href="index.html">Return to the studio</a></span>
+    <a href="https://www.instagram.com/akiristudiomv/" target="_blank" rel="noopener noreferrer" class="ig-link" aria-label="Follow Akiri Art Studio on Instagram">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <rect x="3" y="3" width="18" height="18" rx="5" ry="5" />
+        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke-linecap="round" stroke-width="2" />
+      </svg>
+      <span class="ig-link__handle">@akiristudiomv</span>
+    </a>
+  </footer>
+
+  <script>
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

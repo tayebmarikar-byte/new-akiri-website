@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Sun Pendant — Akiri Art Studio</title>
+  <meta name="description" content="A piece for the first settlers and nature worshippers of the Maldives. The Sun Pendant by Akiri Art Studio — komorebi on water, cable or snake chain." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/jpeg" href="assets/akiribadge.jpg" />
+</head>
+<body class="subpage theme--sun">
+
+  <header class="nav scrolled" id="topNav">
+    <a href="index.html" class="nav__brand" aria-label="Akiri Art Studio — Home">
+      <img src="assets/akiribadge.jpg" alt="Akiri Art Studio" class="nav__badge" />
+      <span class="nav__wordmark">Akiri<em>art studio</em></span>
+    </a>
+    <nav>
+      <ul class="nav__links">
+        <li><a href="index.html#story">Story</a></li>
+        <li><a href="index.html#collection">Collection</a></li>
+        <li><a href="index.html#ethos">Ethos</a></li>
+        <li><a href="index.html#inquiry-form">Inquire</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="product-hero">
+    <div class="product-hero__visual">
+      <img src="assets/Akiri Studio-NOOF1106 17.jpg" alt="The Sun Pendant — inspired by the first settlers and nature worshippers of the Maldives" />
+    </div>
+
+    <div class="product-hero__content">
+      <span class="eyebrow product-hero__eyebrow">No. 04 · The Collection</span>
+      <h1 class="product-hero__title">The <em>Sun</em><br>Pendant.</h1>
+      <p class="product-hero__lede">
+        For an afternoon you may not know yet — a joali, a stand of palms, and komorebi drifting across the lagoon like coins on the water.
+      </p>
+
+      <!-- STANDARDIZED 3-ITEM META -->
+      <div class="product-hero__meta">
+        <div class="product-hero__meta-item">
+          <span class="eyebrow">Chain</span>
+          <span>Cable or snake</span>
+        </div>
+        <div class="product-hero__meta-item">
+          <span class="eyebrow">Colourway</span>
+          <span>Gold</span>
+        </div>
+        <div class="product-hero__meta-item">
+          <span class="eyebrow">Made</span>
+          <span>To order, in Malé</span>
+        </div>
+      </div>
+
+      <a href="index.html#inquiry-form" class="btn">
+        <span>Reach out to place order</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="product-essay">
+    <div class="product-essay__inner">
+      <span class="eyebrow">The story</span>
+      <h2>Before the islands had a name, <em>they had sun.</em></h2>
+
+      <p class="lede">
+        The first people who found the Maldives — fishermen, navigators, quiet nature worshippers — wrote their lives by it.
+      </p>
+
+      <p>
+        Long before the country had its name, before its alphabet, before the call of the Sangu travelled island to island, the sun was already at work here. It dried the boats. It cured the fish. It told the time when nothing else could. It was the steady, generous god of an archipelago that has always been a little too small for borders. The first settlers paid it the kind of attention that gets confused, much later, for worship.
+      </p>
+
+      <p>
+        The Sun Pendant is our offering back. We made it thinking of an afternoon you may already know, and one you may not: sitting on a <em>joali</em> — the wide, woven swing strung up between two palms in every old Maldivian garden — watching <em>komorebi</em>, the Japanese word for sunlight filtered through leaves, drifting across the lagoon like loose coins on the water. The pendant is small, deliberate, and rayed; it sits warm against the skin in any weather, the way the sun itself seems to.
+      </p>
+
+      <p>
+        Set it on a cable chain for an easier, more open feel, or a snake chain to keep it close. Wear it anywhere you'd like a little more light.
+      </p>
+    </div>
+  </section>
+
+  <section class="product-gallery">
+    <div class="product-gallery__inner">
+      <div class="reveal">
+        <img src="assets/Akiri Studio-NOOF1080 15.jpg" alt="A close-up of the Sun Pendant — light catching the rays" loading="lazy" />
+      </div>
+      <div class="reveal">
+        <img src="assets/Akiri Studio-NOOF1174 22.jpg" alt="The Sun Pendant nested in a jar — studio still life" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-strip">
+    <div class="cta-strip__inner reveal">
+      <h2>Wear it anywhere you'd like <em>a little more light.</em></h2>
+      <p>Tell us your chain preference and we'll be in touch with pricing and lead time.</p>
+      <a href="index.html#inquiry-form" class="btn btn--ghost">
+        <span>Reach out to place order</span>
+      </a>
+    </div>
+  </section>
+
+  <footer class="page-footer">
+    <span>© <span id="year"></span> Akiri Art Studio · <a href="index.html">Return to the studio</a></span>
+    <a href="https://www.instagram.com/akiristudiomv/" target="_blank" rel="noopener noreferrer" class="ig-link" aria-label="Follow Akiri Art Studio on Instagram">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <rect x="3" y="3" width="18" height="18" rx="5" ry="5" />
+        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke-linecap="round" stroke-width="2" />
+      </svg>
+      <span class="ig-link__handle">@akiristudiomv</span>
+    </a>
+  </footer>
+
+  <script>
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

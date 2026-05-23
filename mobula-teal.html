@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Mobula Pendant — Teal · Akiri Art Studio</title>
+  <meta name="description" content="The lagoon at its highest hour, electric and alive. The Mobula Pendant — Teal — by Akiri Art Studio. Cable or snake chain." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/jpeg" href="assets/akiribadge.jpg" />
+</head>
+<body class="subpage theme--teal">
+
+  <header class="nav scrolled" id="topNav">
+    <a href="index.html" class="nav__brand" aria-label="Akiri Art Studio — Home">
+      <img src="assets/akiribadge.jpg" alt="Akiri Art Studio" class="nav__badge" />
+      <span class="nav__wordmark">Akiri<em>art studio</em></span>
+    </a>
+    <nav>
+      <ul class="nav__links">
+        <li><a href="index.html#story">Story</a></li>
+        <li><a href="index.html#collection">Collection</a></li>
+        <li><a href="index.html#ethos">Ethos</a></li>
+        <li><a href="index.html#inquiry-form">Inquire</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="product-hero">
+    <div class="product-hero__visual">
+      <img src="assets/Akiri Studio-NOOF1154 20.jpg" alt="The Mobula Pendant in Teal — the lagoon at its highest hour" />
+    </div>
+
+    <div class="product-hero__content">
+      <span class="eyebrow product-hero__eyebrow">No. 03 · Teal Colourway</span>
+      <h1 class="product-hero__title">The <em>Mobula</em><br>Pendant.</h1>
+      <p class="product-hero__lede">
+        The lagoon at its highest hour — the moment the water turns electric and the rays cut silver lines through impossible blue.
+      </p>
+
+      <!-- STANDARDIZED 3-ITEM META -->
+      <div class="product-hero__meta">
+        <div class="product-hero__meta-item">
+          <span class="eyebrow">Chain</span>
+          <span>Cable or snake</span>
+        </div>
+        <div class="product-hero__meta-item">
+          <span class="eyebrow">Colourway</span>
+          <span>Teal</span>
+        </div>
+        <div class="product-hero__meta-item">
+          <span class="eyebrow">Made</span>
+          <span>To order, in Malé</span>
+        </div>
+      </div>
+
+      <a href="index.html#inquiry-form" class="btn">
+        <span>Reach out to place order</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="product-essay">
+    <div class="product-essay__inner">
+      <span class="eyebrow">The story</span>
+      <h2>Same fever. <em>Cooler water.</em></h2>
+
+      <p class="lede">
+        If the Roseate is dusk, the Teal is mid-morning — the hour when the lagoon turns its loudest colour and forgets to be subtle.
+      </p>
+
+      <p>
+        Anyone who has stood on a Maldivian shore around eleven a.m. knows the colour we mean. It is not a blue that asks for permission. It is the green-blue that makes the sand look whiter, the sky look thinner, and the manta rays — moving through it in slow, looping fevers — look like silver cut from a different element altogether. Photographs of it always come back looking edited. They were not.
+      </p>
+
+      <p>
+        The Teal colourway is our attempt to keep that moment portable. Same fever, same single ray held mid-glide, same lore of friendship and radiance and circling back — but pulled toward the cooler end of the day, when the light is sharp and the water is in motion. It's the piece for the days you want to feel the open ocean instead of the harbour. For the people who travel light and make a noise about it.
+      </p>
+
+      <p>
+        Choose a cable chain for an easier, more open silhouette, or a snake chain for something quieter and more close-set. Either reads like a small, contained piece of brilliant water.
+      </p>
+    </div>
+  </section>
+
+  <section class="product-gallery">
+    <div class="product-gallery__inner">
+      <div class="reveal">
+        <img src="assets/Akiri Studio-NOOF1166 21.jpg" alt="The Mobula Teal Pendant — lifestyle image, the lagoon's electric blue" loading="lazy" />
+      </div>
+      <div class="reveal">
+        <img src="assets/Akiri Studio-NOOF0946 11.jpg" alt="Both Mobula colourways side by side — Roseate and Teal" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-strip">
+    <div class="cta-strip__inner reveal">
+      <h2>The lagoon, <em>kept portable.</em></h2>
+      <p>Tell us your chain preference and we'll come back with pricing and lead time.</p>
+      <a href="index.html#inquiry-form" class="btn btn--ghost">
+        <span>Reach out to place order</span>
+      </a>
+    </div>
+  </section>
+
+  <footer class="page-footer">
+    <span>© <span id="year"></span> Akiri Art Studio · <a href="index.html">Return to the studio</a></span>
+    <a href="https://www.instagram.com/akiristudiomv/" target="_blank" rel="noopener noreferrer" class="ig-link" aria-label="Follow Akiri Art Studio on Instagram">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <rect x="3" y="3" width="18" height="18" rx="5" ry="5" />
+        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke-linecap="round" stroke-width="2" />
+      </svg>
+      <span class="ig-link__handle">@akiristudiomv</span>
+    </a>
+  </footer>
+
+  <script>
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
